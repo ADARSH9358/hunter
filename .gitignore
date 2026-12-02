@@ -1,0 +1,24 @@
+# Python virtual environments
+.venv/
+venv/
+venv*/
+backend/venv*/
+.venv321/
+
+# Node
+node_modules/
+.next/
+*.tsbuildinfo
+
+# Python cache
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# Database
+*.db
+*.db-*
+
+# Storage and environment
+backend/storage/
+.env
